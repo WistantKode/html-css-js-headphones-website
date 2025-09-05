@@ -1,5 +1,5 @@
 # Responsive Headphones Website
-## [Preview Image] (https://wistantkode-html-css-js-headphones-website.vercel.app/)
+## [Preview Image] (https://wistant-html-css-js-headphones-website.vercel.app/)
 ### Responsive Headphones Website
 
 - Responsive Headphones Website Design Using HTML CSS & JavaScript
